@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "Please cite the paper that describes the experiment you use. Both records are in CITATION.bib."
+type: software
+title: "Sisyphus: LoRa downlink receiver research artifact"
+version: "1.0.0"
+authors:
+  - name: "Sisyphus contributors"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+keywords:
+  - LoRa
+  - backscatter
+  - low-power receivers
+  - CMOS
+preferred-citation:
+  type: article
+  title: "Bringing LoRa Downlink to Backscatter Devices"
+  journal: "IEEE Transactions on Networking"
+  year: 2026
+  volume: 34
+  start: 2529
+  end: 2543
+  doi: 10.1109/TON.2025.3648008
+  authors:
+    - family-names: Wang
+      given-names: Han
+    - family-names: Song
+      given-names: Yihang
+    - family-names: Meng
+      given-names: Qianhe
+    - family-names: Zhang
+      given-names: Chong
+    - family-names: Li
+      given-names: Songfan
+    - family-names: Wu
+      given-names: Shuwei
+    - family-names: Zhang
+      given-names: Ruizhe
+    - family-names: Lu
+      given-names: Li

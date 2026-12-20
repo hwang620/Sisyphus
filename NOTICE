@@ -1,0 +1,23 @@
+Sisyphus research artifact, version 1.0.0
+Copyright 2026 Sisyphus contributors
+
+The original MATLAB, C, Python, shell and CAD generation code in this
+distribution is licensed under the Apache License, Version 2.0 (LICENSE).
+https://www.apache.org/licenses/LICENSE-2.0
+
+The authors' documentation,
+figures and original board drawings in this distribution are licensed
+under Creative Commons Attribution 4.0 International.
+https://creativecommons.org/licenses/by/4.0/
+See LICENSES/CC-BY-4.0.txt. Credit the Sisyphus contributors, name the
+artifact version, link the license and identify any changes. CITATION.bib
+lists the publications associated with the prototype.
+
+LoRaPHY 0.2.1 is by jkadbear, copyright 2020–2022, distributed under
+the MIT License in third_party/LoRaPHY/LICENSE.
+https://github.com/jkadbear/LoRaPHY
+
+These licenses apply only to material the contributors can license.
+Third-party component library assets, semiconductor process files,
+vendor tools and the published papers remain subject to their own terms.
+The CMOS study is a later extension of the prototype work.

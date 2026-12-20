@@ -1,0 +1,6 @@
+envSetVal("asimenv.startup" "projectDir" 'string "./oa_project")
+simulator('spectre)
+design("Sisyphus65" "tb_RX65" "schematic")
+resultsDir("./ocean_psf")
+printf("SLR_NET %L\n" createNetlist(?recreateAll t ?display nil))
+exit()

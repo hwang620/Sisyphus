@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.png binary
+*.SchDoc binary
+*.PcbDoc binary
+*.zip binary
+*.raw binary
+third_party/** -text
+*.sh text eol=lf

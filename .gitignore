@@ -1,0 +1,25 @@
+/results/
+__pycache__/
+*.pyc
+*.asv
+*.log
+*.m~
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.venv/
+.env
+*.cdslck
+*.zip
+/data/
+*.raw
+*.csv
+*.gds
+*.scs
+*.oa
+*.drc
+*.lvs
+*.rcx
+**/History/
+**/Project Outputs for */
